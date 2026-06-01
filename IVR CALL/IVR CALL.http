@@ -1,0 +1,6 @@
+@IVR_CALL_HostAddress = http://localhost:5167
+
+GET {{IVR_CALL_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
